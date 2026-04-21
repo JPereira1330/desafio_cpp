@@ -1,0 +1,26 @@
+[
+{
+  "directory": "/home/nyex/Projetos/Desafio",
+  "command": "/usr/bin/c++  -I/home/nyex/Projetos/Desafio/src -std=gnu++17 -o CMakeFiles/Desafio.dir/src/core/Config.cpp.o -c /home/nyex/Projetos/Desafio/src/core/Config.cpp",
+  "file": "/home/nyex/Projetos/Desafio/src/core/Config.cpp",
+  "output": "CMakeFiles/Desafio.dir/src/core/Config.cpp.o"
+},
+{
+  "directory": "/home/nyex/Projetos/Desafio",
+  "command": "/usr/bin/c++  -I/home/nyex/Projetos/Desafio/src -std=gnu++17 -o CMakeFiles/Desafio.dir/src/main.cpp.o -c /home/nyex/Projetos/Desafio/src/main.cpp",
+  "file": "/home/nyex/Projetos/Desafio/src/main.cpp",
+  "output": "CMakeFiles/Desafio.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/nyex/Projetos/Desafio",
+  "command": "/usr/bin/c++  -I/home/nyex/Projetos/Desafio/src -std=gnu++17 -o CMakeFiles/Desafio.dir/src/models/Client.cpp.o -c /home/nyex/Projetos/Desafio/src/models/Client.cpp",
+  "file": "/home/nyex/Projetos/Desafio/src/models/Client.cpp",
+  "output": "CMakeFiles/Desafio.dir/src/models/Client.cpp.o"
+},
+{
+  "directory": "/home/nyex/Projetos/Desafio",
+  "command": "/usr/bin/c++  -I/home/nyex/Projetos/Desafio/src -std=gnu++17 -o CMakeFiles/Desafio.dir/src/network/ServerManager.cpp.o -c /home/nyex/Projetos/Desafio/src/network/ServerManager.cpp",
+  "file": "/home/nyex/Projetos/Desafio/src/network/ServerManager.cpp",
+  "output": "CMakeFiles/Desafio.dir/src/network/ServerManager.cpp.o"
+}
+]
